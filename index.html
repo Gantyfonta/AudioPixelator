@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio Pixelator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Audio Pixelator</h1>
+        <div class="upload-section">
+            <input type="file" id="audioInput" accept="audio/*">
+            <label for="pixelationLevel">Pixelation Level:</label>
+            <input type="range" id="pixelationLevel" min="1" max="50" value="10">
+            <span id="pixelValue">10</span>
+        </div>
+        
+        <div class="audio-section">
+            <h3>Original Audio:</h3>
+            <audio id="originalAudio" controls></audio>
+            
+            <h3>Pixelated Audio:</h3>
+            <audio id="pixelatedAudio" controls></audio>
+        </div>
+
+        <div class="button-section">
+            <button id="processButton" disabled>Process Audio</button>
+            <button id="downloadButton" disabled>Download Pixelated Audio</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+
